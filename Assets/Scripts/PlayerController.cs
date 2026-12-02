@@ -11,6 +11,7 @@ public class PlayerController : MonoBehaviour
     public LayerMask blocksMovement;
     private Rigidbody2D rb;
     public bool isLoopFinished = false;
+    public float distanceSnapThreshold = 2f;
 
     void Start()
     {
@@ -68,6 +69,14 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
-        transform.position = Vector3.MoveTowards(transform.position, movePoint.position, moveSpeed * Time.deltaTime);
+        if (Vector3.Distance(transform.position, movePoint.position) > distanceSnapThreshold)
+        {
+            transform.position = movePoint.position;
+        } 
+        else
+        { 
+            transform.position = Vector3.MoveTowards(transform.position, movePoint.position, moveSpeed * Time.deltaTime); 
+        }
+            
     }
 }

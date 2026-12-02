@@ -21,6 +21,8 @@ public class MainMenuController : MonoBehaviour
 
     public void Level3() => OpenNamePanel(3);
 
+    public void Level4() => OpenNamePanel(4);
+
     public void Quit() => Application.Quit();
 
     void Start()

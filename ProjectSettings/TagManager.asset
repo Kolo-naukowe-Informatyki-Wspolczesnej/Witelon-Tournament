@@ -11,6 +11,8 @@ TagManager:
   - Gate2
   - Gate3
   - Gate4
+  - PlayerMovePoint
+  - PortalA
   layers:
   - Default
   - TransparentFX
