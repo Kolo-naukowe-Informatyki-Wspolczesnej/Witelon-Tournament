@@ -1,7 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-
 public static class PlayerSession
 {
     public static string PlayerName { get; private set; } = "";

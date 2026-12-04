@@ -1,9 +1,5 @@
 using System;
-using System.Collections;
-using System.Collections.Generic;
 using TMPro;
-using Unity.VisualScripting;
-using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Video;
@@ -35,7 +31,7 @@ public class MainMenuController : MonoBehaviour
     private int pendingLevel = -1;
 
     public void Level1() => OpenNamePanel(1);
-    
+
     public void Level2() => OpenNamePanel(2);
 
     public void Level3() => OpenNamePanel(3);
@@ -68,7 +64,7 @@ public class MainMenuController : MonoBehaviour
     public void ConfirmName()
     {
         string name = nameInput.text.Trim();
-        
+
         if (string.IsNullOrEmpty(name))
         {
             if (error != null) error.text = "Nazwa nie mo¿e byæ pusta!";
