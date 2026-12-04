@@ -1,7 +1,5 @@
-using Unity.VisualScripting;
-using UnityEngine;
 using System.Collections;
-using System.Collections.Generic;
+using UnityEngine;
 
 public class PlayerController : MonoBehaviour
 {
@@ -56,7 +54,7 @@ public class PlayerController : MonoBehaviour
         }
         while (!Physics2D.OverlapCircle(movePoint.position + vector, .2f, blocksMovement))
         {
-            if (HasReachedFinish) 
+            if (HasReachedFinish)
             {
                 break;
             }
@@ -72,11 +70,11 @@ public class PlayerController : MonoBehaviour
         if (Vector3.Distance(transform.position, movePoint.position) > distanceSnapThreshold)
         {
             transform.position = movePoint.position;
-        } 
-        else
-        { 
-            transform.position = Vector3.MoveTowards(transform.position, movePoint.position, moveSpeed * Time.deltaTime); 
         }
-            
+        else
+        {
+            transform.position = Vector3.MoveTowards(transform.position, movePoint.position, moveSpeed * Time.deltaTime);
+        }
+
     }
 }
