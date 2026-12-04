@@ -4,6 +4,7 @@ Edukacyjna gra logiczno-programistyczna 2D stworzona w silniku **Unity**, przygo
 
 > **Pełna dokumentacja projektu (zasady turnieju, instrukcja stanowiskowa, architektura kodu oraz opis mechanik) dostępna jest w [Wiki repozytorium](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej/Witelon-Tournament/wiki).**
 
+> **Pobierz gotową grę (Windows):** Najnowszą spakowaną wersję gotową do uruchomienia bez instalacji Unity znajdziesz w sekcji **[Releases (Pobierz najnowszą wersję)](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej/Witelon-Tournament/releases/latest)**.
 ---
 
 ## Mechanika gry
