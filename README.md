@@ -68,3 +68,4 @@ Szczegółową konfigurację warstw, tagów oraz ustawień scen znajdziesz w sek
 * **Miron Kwiatkowski** – [GitHub](https://github.com/miron-kwiatkowski)
 * **Julia Kozłowska** – [GitHub](https://github.com/1JuliaKozlowska)
 * **Mateusz Bogacz-Drewniak** – [GitHub](https://github.com/mateusz-bogacz-collegiumwitelona/)
+* **Nadia Duplaga** – [GitHub](https://github.com/NadiaDuplaga)
